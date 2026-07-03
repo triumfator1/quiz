@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Test quiz</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="quiz">
+            <form action="form.php" class="quiz__form" method="POST">
+                <div class="quiz__questions-form quiz__form-step form-step form-step_active">
+                    <h1 class="quiz__heading quiz__questions-heading">
+                        ответьте на 4 вопроса и мы подберем оптимальный пакет документов для вашей организации для
+                        работы с персональными данными
+                    </h1>
+                    <div class="quiz__body">
+                        <div class="quiz__question quiz__question_active">
+                            <h2 class="quiz__question-title">1. Выберете вашу организационно правовую форму:</h2>
+                            <div class="quiz__question-body">
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label">
+                                        юридическое лицо
+                                        <input type="radio" id="legal_entity" name="legal_form" value="legal_entity"
+                                            checked>
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="ie">
+                                        ИП
+                                        <input type="radio" id="ie" name="legal_form" value="ie">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="government">
+                                        государственный орган
+                                        <input type="radio" id="government" name="legal_form" value="government">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="municipal">
+                                        муниципальный орган
+                                        <input type="radio" id="municipal" name="legal_form" value="municipal">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="individual">
+                                        физическое лицо
+                                        <input type="radio" id="individual" name="legal_form" value="individual">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="foreign">
+                                        иностранный гражданин
+                                        <input type="radio" id="foreign" name="legal_form" value="foreign">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="quiz__question">
+                            <h2 class="quiz__question-title">2. Какие категории персональных данных вы обрабатываете:
+                            </h2>
+                            <div class="quiz__question-body">
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="biometric">
+                                        биометрические
+                                        <input type="checkbox" id="biometric" name="data_category" value="biometric">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="special">
+                                        специальные
+                                        <input type="checkbox" id="special" name="data_category" value="special">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="public">
+                                        общедоступные
+                                        <input type="checkbox" id="public" name="data_category" value="public">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="other">
+                                        иные
+                                        <input type="checkbox" id="other" name="data_category" value="other">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="quiz__question">
+                            <h2 class="quiz__question-title">3. персональные данные каких субъектов вы обрабатываете:
+                            </h2>
+                            <div class="quiz__question-body">
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="clients">
+                                        клиенты
+                                        <input type="checkbox" id="clients" name="data_subject" value="clients">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="employees">
+                                        сотрудники
+                                        <input type="checkbox" id="employees" name="data_subject" value="employees">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="counterparties">
+                                        контрагенты
+                                        <input type="checkbox" id="counterparties" name="data_subject"
+                                            value="counterparties">
+                                        <span class="quiz__checkbox"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="quiz__question">
+                            <h2 class="quiz__question-title">4. С каким объемом персональных данных вы работаете:</h2>
+                            <div class="quiz__question-body">
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="less_100">
+                                        менее 100 000
+                                        <input type="radio" id="less_100" name="data_volume" value="less_100">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                                <div class="quiz__question-input-group input-group">
+                                    <label class="quiz__question-label" for="more_100">
+                                        Более 100 000
+                                        <input type="radio" id="more_100" name="data_volume" value="more_100">
+                                        <span class="quiz__radio-button radio-button"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quiz__footer">
+                        <div class="quiz__footer-block quiz__question-counter">
+                            Вопрос <span id="question-number">1</span> из 4
+                        </div>
+                        <button id="button-next" class="quiz__footer-block button" type="button">
+                            Далее
+                        </button>
+                    </div>
+                </div>
+
+                <div class="quiz__contacts-form quiz__form-step form-step">
+                    <h1 class="quiz__heading quiz__contacts-heading">
+                        Оставьте ваши контактные данные и мы рассчитаем стоимость пакета документов
+                    </h1>
+                    <div class="quiz__contacts-body">
+                        <div class="quiz__contacts-input-group input-group">
+                            <label for="phone">Номер телефона</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 xxx xx xx">
+                        </div>
+                        <div class="quiz__contacts-input-group input-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.ru">
+                        </div>
+                        <div class="quiz__info">
+                            Обязательно отметьте поля ниже*
+                        </div>
+                        <div class="quiz__contacts-input-group_last quiz__contacts-input-group input-group">
+                            <input type="checkbox" name="personal_data" id="personal_data">
+                            <label class="info-label" for="personal_data">
+                                Нажимая кнопку "Cгенерировать текст сообщения", я соглашаюсь на обработку моих
+                                персональных данных в соотв. с ФЗ от 27.07.2006 №152-ФЗ на условиях и для целей,
+                                определенных Политикой конфиденциальности. *
+                            </label>
+                        </div>
+                        <div class="quiz__contacts-footer">
+                            <button class="quiz__footer-block button" type="submit">
+                                Рассчитать стоимость
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
